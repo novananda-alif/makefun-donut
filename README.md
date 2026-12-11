@@ -1,1 +1,2 @@
-# makefun-donut
+[![make.fun](https://make.fun/badge/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7.svg)](https://make.fun) [![rank](https://make.fun/badge/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7/novananda-alif/makefun-donut/rank.svg)](https://make.fun) [![reward](https://make.fun/badge/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7/novananda-alif/makefun-donut/reward.svg)](https://make.fun)
+# donut
